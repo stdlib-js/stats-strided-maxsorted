@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-14)
+## Unreleased (2026-12-26)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`d049d5f`](https://github.com/stdlib-js/stdlib/commit/d049d5f8545fbbf5e2c816556ce3e4059612ea58) - respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` [(#17836)](https://github.com/stdlib-js/stdlib/pull/17836)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`d049d5f`](https://github.com/stdlib-js/stdlib/commit/d049d5f8545fbbf5e2c816556ce3e4059612ea58) - **fix:** respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` [(#17836)](https://github.com/stdlib-js/stdlib/pull/17836) _(by Abhay Siri A M)_
 -   [`aed59d8`](https://github.com/stdlib-js/stdlib/commit/aed59d8fb4f75747d24fef73037981716ca2da19) - **refactor:** update paths _(by Neeraj Pathak)_
 -   [`d6c72a0`](https://github.com/stdlib-js/stdlib/commit/d6c72a042cca76e97759951cdbf89375b784e16a) - **bench:** refactor to use string interpolation in `stats/strided` [(#11359)](https://github.com/stdlib-js/stdlib/pull/11359) _(by Karan Anand)_
 
@@ -25,8 +36,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Abhay Siri A M
 -   Karan Anand
 -   Neeraj Pathak
 
